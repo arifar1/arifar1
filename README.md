@@ -14,8 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-Я изучаю С++, алгоритмы, computer science
-Ищу работу Junior инженера C++(Junior Test Engineer C++)
+Я изучаю С++, алгоритмы, computer science.
+
+Ищу работу Junior инженера C++(Junior Test Engineer C++).
 
 - хочу развиваться в сфере разработки:
 - работать с C++ API (headers, ABI, .so)
@@ -27,4 +28,4 @@ Here are some ideas to get you started:
 
 На связи в телеграме https://t.me/yury_kornev
 
-Email: arifar@yamdex.ru
+Email: arifar@yandex.ru
